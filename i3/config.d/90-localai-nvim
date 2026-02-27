@@ -1,0 +1,2 @@
+# Neovim (Local AI) launcher
+bindsym $mod+g exec --no-startup-id env OPENAI_API_KEY="local" NVIM_MINIMAL= alacritty -e /home/linuxbrew/.linuxbrew/bin/nvim
